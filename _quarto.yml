@@ -1,0 +1,24 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - "datos/*"
+
+lang: es
+
+website:
+  title: "PEC3 · Visualización de datos"
+  page-footer:
+    center: "Marta Benítez Hernández · Visualización de datos · Máster Universitario en Ciencia de Datos (UOC) · 2026"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+
+execute:
+  echo: false
+  warning: false
+  message: false

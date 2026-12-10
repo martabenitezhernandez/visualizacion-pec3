@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.42">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Te queda un mes para tu viaje a la playa. ¿Reservas ya o esperas? – PEC3 · Visualización de datos</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-98bc5e15ca00986a511e66da801f1277.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Sin resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<script src="site_libs/plotly-binding-4.10.4/plotly.js"></script>
+<script src="site_libs/typedarray-0.1/typedarray.min.js"></script>
+<script src="site_libs/jquery-3.5.1/jquery.min.js"></script>
+<link href="site_libs/crosstalk-1.2.1/css/crosstalk.min.css" rel="stylesheet">
+<script src="site_libs/crosstalk-1.2.1/js/crosstalk.min.js"></script>
+<link href="site_libs/plotly-htmlwidgets-css-2.11.1/plotly-htmlwidgets.css" rel="stylesheet">
+<script src="site_libs/plotly-main-2.11.1/plotly-latest.min.js"></script>
+<script src="site_libs/plotly-locale-es-2.11.1/es.js"></script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="fullcontent">
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Te queda un mes para tu viaje a la playa. ¿Reservas ya o esperas?</h1>
+<p class="subtitle lead">Esperar a la última semana sale más barato, pero no aparecerán muchas más habitaciones</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="hero">
+<div class="hero-dato">
+<div class="pre">
+Esperar sale más barato
+</div>
+<div class="comparacion">
+<div>
+<div class="txt">
+Si reservas ya, pagas un
+</div>
+<div class="cifra morado">
+11&nbsp;% más
+</div>
+<div class="txt">
+de lo habitual
+</div>
+</div>
+<div>
+<div class="txt">
+Si esperas a la última semana, pagas un
+</div>
+<div class="cifra verde">
+4&nbsp;% menos
+</div>
+<div class="txt">
+de lo habitual
+</div>
+</div>
+</div>
+</div>
+<div class="hero-dato">
+<div class="pre">
+Pero solo
+</div>
+<div class="cifra">
+10 de 100
+</div>
+<div class="txt">
+reservas se cancelan en ese último mes
+</div>
+</div>
+</div>
+<p class="hero-nota">
+Precio comparado con lo habitual en el mismo mes. Resort del Algarve, 39.306 reservas de 2015 a 2017.
+</p>
+<section id="reservo-ya-o-espero" class="level2">
+<h2 class="anchored" data-anchor-id="reservo-ya-o-espero">¿Reservo ya o espero?</h2>
+<p>Te queda un mes para el viaje. Ves algunas habitaciones, pero ninguna te convence del todo. ¿Coges una ya o esperas a que aparezca algo mejor?</p>
+<div class="creencia">
+<p>“Si espero, me saldrá carísimo… aunque, a lo mejor, alguien cancela y aparece una habitación mejor.”</p>
+</div>
+<p>Lo hemos comprobado con las reservas reales de un resort del Algarve, y los datos dicen justo lo contrario.</p>
+</section>
+<section id="si-esperas-no-te-saldrá-más-caro" class="level2">
+<h2 class="anchored" data-anchor-id="si-esperas-no-te-saldrá-más-caro">Si esperas, no te saldrá más caro…</h2>
+<p>El momento más caro para reservar no es el último, sino <span class="morado">entre una semana y un mes antes</span>, justo cuando estás tú.</p>
+<p class="titulo-grafico">
+Precio pagado según la antelación con la que se reservó
+</p>
+<p class="sub-grafico">
+Cuánto más caro o más barato que lo habitual en el mismo mes
+</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-8d3070da64f5879ef89e" style="width:100%;height:390px;"></div>
+<script type="application/json" data-for="htmlwidget-8d3070da64f5879ef89e">{"x":{"visdat":{"74f47cc919d":["function () ","plotlyVisDat"],"74f3514b518":["function () ","data"],"74f1921415":["function () ","data"],"74f34b44051":["function () ","data"],"74f287cc6e1":["function () ","data"]},"cur_data":"74f287cc6e1","attrs":{"74f47cc919d":{"x":"Más de 1 año","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"y":0,"xend":"Última semana","yend":0,"type":"scatter","mode":"lines","line":{"color":"#898781","dash":"dash","width":1},"hoverinfo":"skip","showlegend":false,"inherit":true},"74f3514b518":{"x":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"y":0,"xend":{},"yend":{},"type":"scatter","mode":"lines","line":{"color":"#a3a29b","width":2},"hoverinfo":"skip","showlegend":false,"inherit":true},"74f1921415":{"x":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"y":0,"xend":{},"yend":{},"type":"scatter","mode":"lines","line":{"color":"#7B3294","width":2},"hoverinfo":"skip","showlegend":false,"inherit":true},"74f34b44051":{"x":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"y":0,"xend":{},"yend":{},"type":"scatter","mode":"lines","line":{"color":"#1B7837","width":2},"hoverinfo":"skip","showlegend":false,"inherit":true},"74f287cc6e1":{"x":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"y":{},"type":"scatter","mode":"markers","marker":{"color":["#a3a29b","#a3a29b","#a3a29b","#a3a29b","#7B3294","#1B7837"],"size":14,"line":{"color":"#ffffff","width":2}},"text":{},"hovertemplate":"%{text}<extra><\/extra>","showlegend":false,"inherit":true}},"layout":{"margin":{"b":50,"l":50,"t":10,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":{"text":"Cuánto antes del viaje se hizo la reserva","font":{"color":"#52514e"}},"tickfont":{"color":"#0b0b0b","size":13},"showgrid":false,"type":"category","categoryorder":"array","categoryarray":["Más de 1 año","6-12 meses","3-6 meses","1-3 meses","8-30 días","Última semana"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"","tickformat":"+.0%","range":[-0.22,0.17999999999999999],"gridcolor":"#eeede8","zeroline":false,"tickfont":{"color":"#898781"}},"annotations":[{"x":0,"y":-0.15079365079365081,"text":"-15 %","showarrow":false,"yshift":-18,"font":{"color":"#52514e","size":13}},{"x":1,"y":-0.11537192654839712,"text":"-12 %","showarrow":false,"yshift":-18,"font":{"color":"#52514e","size":13}},{"x":2,"y":0.011764705882353121,"text":"+1 %","showarrow":false,"yshift":18,"font":{"color":"#52514e","size":13}},{"x":3,"y":0.06174603174603166,"text":"+6 %","showarrow":false,"yshift":18,"font":{"color":"#52514e","size":13}},{"x":4,"y":0.10582010582010581,"text":"+11 %","showarrow":false,"yshift":18,"font":{"color":"#52514e","size":13}},{"x":5,"y":-0.038461538461538436,"text":"-4 %","showarrow":false,"yshift":-18,"font":{"color":"#52514e","size":13}},{"x":5.5,"y":0,"text":"precio habitual","showarrow":false,"yshift":10,"xanchor":"right","font":{"color":"#898781","size":12}}],"hoverlabel":{"bgcolor":"#ffffff","font":{"color":"#0b0b0b"}},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"locale":"es","displayModeBar":false},"data":[{"x":["Más de 1 año","Última semana"],"y":[0,0],"type":"scatter","mode":"lines","line":{"color":"#898781","dash":"dash","width":1},"hoverinfo":["skip","skip"],"showlegend":false,"marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["Más de 1 año","Más de 1 año",null,"6-12 meses","6-12 meses",null,"3-6 meses","3-6 meses",null,"1-3 meses","1-3 meses"],"y":[0,-0.15079365079365081,null,0,-0.11537192654839712,null,0,0.011764705882353121,null,0,0.06174603174603166],"type":"scatter","mode":"lines","line":{"color":"#a3a29b","width":2},"hoverinfo":["skip","skip",null,"skip","skip",null,"skip","skip",null,"skip","skip"],"showlegend":false,"marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["8-30 días","8-30 días"],"y":[0,0.10582010582010581],"type":"scatter","mode":"lines","line":{"color":"#7B3294","width":2},"hoverinfo":["skip","skip"],"showlegend":false,"marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["Última semana","Última semana"],"y":[0,-0.038461538461538436],"type":"scatter","mode":"lines","line":{"color":"#1B7837","width":2},"hoverinfo":["skip","skip"],"showlegend":false,"marker":{"color":"rgba(214,39,40,1)","line":{"color":"rgba(214,39,40,1)"}},"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["Más de 1 año","6-12 meses","3-6 meses","1-3 meses","8-30 días","Última semana"],"y":[-0.15079365079365081,-0.11537192654839712,0.011764705882353121,0.06174603174603166,0.10582010582010581,-0.038461538461538436],"type":"scatter","mode":"markers","marker":{"color":["#a3a29b","#a3a29b","#a3a29b","#a3a29b","#7B3294","#1B7837"],"size":14,"line":{"color":"#ffffff","width":2}},"text":["<b>Reservada con Más de 1 año de antelación<\/b><br>Precio: 15 % más barato de lo habitual<br>437 reservas","<b>Reservada con 6-12 meses de antelación<\/b><br>Precio: 12 % más barato de lo habitual<br>7.232 reservas","<b>Reservada con 3-6 meses de antelación<\/b><br>Precio: 1 % más caro de lo habitual<br>8.147 reservas","<b>Reservada con 1-3 meses de antelación<\/b><br>Precio: 6 % más caro de lo habitual<br>8.643 reservas","<b>Reservada con 8-30 días de antelación<\/b><br>Precio: 11 % más caro de lo habitual<br>6.258 reservas","<b>Reservada la última semana<\/b><br>Precio: 4 % más barato de lo habitual<br>8.589 reservas"],"hovertemplate":["%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>"],"showlegend":false,"error_y":{"color":"rgba(148,103,189,1)"},"error_x":{"color":"rgba(148,103,189,1)"},"line":{"color":"rgba(148,103,189,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<p>Si <span class="morado">reservas ahora</span> pagas un <strong>11&nbsp;% más</strong> de lo habitual; si esperas a la <span class="verde">última semana</span>, un <strong>4&nbsp;% menos</strong>.</p>
+<p class="nota-grafico">
+Comparamos cada reserva con lo que costaba normalmente ese mismo mes, porque en agosto todo es mucho más caro que en noviembre. Cada punto es la mediana del precio por noche de ese grupo de reservas; pasa el ratón para ver el detalle.
+</p>
+</section>
+<section id="y-pasa-todos-los-meses-del-año" class="level2">
+<h2 class="anchored" data-anchor-id="y-pasa-todos-los-meses-del-año">Y pasa todos los meses del año</h2>
+<p class="titulo-grafico">
+Precio de las reservas hechas la última semana y entre 8 y 30 días antes, por mes de llegada
+</p>
+<p class="sub-grafico">
+Cuánto más caro o más barato que lo habitual en ese mes
+</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-d666e074524a87564967" style="width:100%;height:408px;"></div>
+<script type="application/json" data-for="htmlwidget-d666e074524a87564967">{"x":{"visdat":{"74f58be8b00":["function () ","plotlyVisDat"]},"cur_data":"74f58be8b00","attrs":{"74f58be8b00":{"x":"Ene","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"y":0,"xend":"Dic","yend":0,"type":"scatter","mode":"lines","line":{"color":"#898781","dash":"dash","width":1},"hoverinfo":"skip","showlegend":false,"inherit":true},"74f58be8b00.1":{"x":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"y":{},"xend":{},"yend":{},"type":"scatter","mode":"lines","line":{"color":"#dedcd5","width":6},"hoverinfo":"skip","showlegend":false,"inherit":true},"74f58be8b00.2":{"x":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"y":{},"type":"scatter","mode":"markers","name":"Entre 8 y 30 días antes","marker":{"color":"#7B3294","size":12,"line":{"color":"#ffffff","width":2}},"text":{},"hovertemplate":"%{text}<extra><\/extra>","inherit":true},"74f58be8b00.3":{"x":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"y":{},"type":"scatter","mode":"markers","name":"Última semana","marker":{"color":"#1B7837","size":12,"line":{"color":"#ffffff","width":2}},"text":{},"hovertemplate":"%{text}<extra><\/extra>","inherit":true}},"layout":{"margin":{"b":30,"l":50,"t":30,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":"","tickfont":{"color":"#0b0b0b","size":13},"showgrid":false,"type":"category","categoryorder":"array","categoryarray":["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"","tickformat":"+.0%","gridcolor":"#eeede8","zeroline":false,"tickfont":{"color":"#898781"}},"legend":{"orientation":"h","x":0,"y":1.1200000000000001,"font":{"color":"#52514e","size":13},"traceorder":"reversed"},"hoverlabel":{"bgcolor":"#ffffff","font":{"color":"#0b0b0b"}},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"locale":"es","displayModeBar":false},"data":[{"x":["Ene","Dic"],"y":[0,0],"type":"scatter","mode":"lines","line":{"color":"#898781","dash":"dash","width":1},"hoverinfo":["skip","skip"],"showlegend":false,"marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["Ene","Ene",null,"Feb","Feb",null,"Mar","Mar",null,"Abr","Abr",null,"May","May",null,"Jun","Jun",null,"Jul","Jul",null,"Ago","Ago",null,"Sep","Sep",null,"Oct","Oct",null,"Nov","Nov",null,"Dic","Dic"],"y":[0,-0.08333333333333337,null,0.057692307692307709,-0.076923076923076761,null,0.071428571428571397,-0.1428571428571429,null,0.11842105263157898,-0.026315789473684181,null,0.14370290635091498,0.062970936490850393,null,0.25745283018867915,0.13207547169811318,null,0.12091503267973858,0.007516339869281019,null,0.14111111111111097,0.015873015873015817,null,0.48806090667897117,0.44768716114892171,null,0,-0.0068965517241379448,null,0.043478260869565188,0,null,0.019720209000505751,-0.19096578459464009],"type":"scatter","mode":"lines","line":{"color":"#dedcd5","width":6},"hoverinfo":["skip","skip",null,"skip","skip",null,"skip","skip",null,"skip","skip",null,"skip","skip",null,"skip","skip",null,"skip","skip",null,"skip","skip",null,"skip","skip",null,"skip","skip",null,"skip","skip",null,"skip","skip"],"showlegend":false,"marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"],"y":[0,0.057692307692307709,0.071428571428571397,0.11842105263157898,0.14370290635091498,0.25745283018867915,0.12091503267973858,0.14111111111111097,0.48806090667897117,0,0.043478260869565188,0.019720209000505751],"type":"scatter","mode":"markers","name":"Entre 8 y 30 días antes","marker":{"color":"#7B3294","size":12,"line":{"color":"#ffffff","width":2}},"text":["<b>Ene<\/b><br>Última semana: 8 % más barato de lo habitual<br>Entre 8 y 30 días antes: igual que lo habitual","<b>Feb<\/b><br>Última semana: 8 % más barato de lo habitual<br>Entre 8 y 30 días antes: 6 % más caro de lo habitual","<b>Mar<\/b><br>Última semana: 14 % más barato de lo habitual<br>Entre 8 y 30 días antes: 7 % más caro de lo habitual","<b>Abr<\/b><br>Última semana: 3 % más barato de lo habitual<br>Entre 8 y 30 días antes: 12 % más caro de lo habitual","<b>May<\/b><br>Última semana: 6 % más caro de lo habitual<br>Entre 8 y 30 días antes: 14 % más caro de lo habitual","<b>Jun<\/b><br>Última semana: 13 % más caro de lo habitual<br>Entre 8 y 30 días antes: 26 % más caro de lo habitual","<b>Jul<\/b><br>Última semana: 1 % más caro de lo habitual<br>Entre 8 y 30 días antes: 12 % más caro de lo habitual","<b>Ago<\/b><br>Última semana: 2 % más caro de lo habitual<br>Entre 8 y 30 días antes: 14 % más caro de lo habitual","<b>Sep<\/b><br>Última semana: 45 % más caro de lo habitual<br>Entre 8 y 30 días antes: 49 % más caro de lo habitual","<b>Oct<\/b><br>Última semana: 1 % más barato de lo habitual<br>Entre 8 y 30 días antes: igual que lo habitual","<b>Nov<\/b><br>Última semana: igual que lo habitual<br>Entre 8 y 30 días antes: 4 % más caro de lo habitual","<b>Dic<\/b><br>Última semana: 19 % más barato de lo habitual<br>Entre 8 y 30 días antes: 2 % más caro de lo habitual"],"hovertemplate":["%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>"],"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"],"y":[-0.08333333333333337,-0.076923076923076761,-0.1428571428571429,-0.026315789473684181,0.062970936490850393,0.13207547169811318,0.007516339869281019,0.015873015873015817,0.44768716114892171,-0.0068965517241379448,0,-0.19096578459464009],"type":"scatter","mode":"markers","name":"Última semana","marker":{"color":"#1B7837","size":12,"line":{"color":"#ffffff","width":2}},"text":["<b>Ene<\/b><br>Última semana: 8 % más barato de lo habitual<br>Entre 8 y 30 días antes: igual que lo habitual","<b>Feb<\/b><br>Última semana: 8 % más barato de lo habitual<br>Entre 8 y 30 días antes: 6 % más caro de lo habitual","<b>Mar<\/b><br>Última semana: 14 % más barato de lo habitual<br>Entre 8 y 30 días antes: 7 % más caro de lo habitual","<b>Abr<\/b><br>Última semana: 3 % más barato de lo habitual<br>Entre 8 y 30 días antes: 12 % más caro de lo habitual","<b>May<\/b><br>Última semana: 6 % más caro de lo habitual<br>Entre 8 y 30 días antes: 14 % más caro de lo habitual","<b>Jun<\/b><br>Última semana: 13 % más caro de lo habitual<br>Entre 8 y 30 días antes: 26 % más caro de lo habitual","<b>Jul<\/b><br>Última semana: 1 % más caro de lo habitual<br>Entre 8 y 30 días antes: 12 % más caro de lo habitual","<b>Ago<\/b><br>Última semana: 2 % más caro de lo habitual<br>Entre 8 y 30 días antes: 14 % más caro de lo habitual","<b>Sep<\/b><br>Última semana: 45 % más caro de lo habitual<br>Entre 8 y 30 días antes: 49 % más caro de lo habitual","<b>Oct<\/b><br>Última semana: 1 % más barato de lo habitual<br>Entre 8 y 30 días antes: igual que lo habitual","<b>Nov<\/b><br>Última semana: igual que lo habitual<br>Entre 8 y 30 días antes: 4 % más caro de lo habitual","<b>Dic<\/b><br>Última semana: 19 % más barato de lo habitual<br>Entre 8 y 30 días antes: 2 % más caro de lo habitual"],"hovertemplate":["%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>","%{text}<extra><\/extra>"],"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"line":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<p>En los <strong>12 meses</strong>, el <span class="verde">punto verde</span> queda por debajo del <span class="morado">morado</span>. En la mayoría la diferencia es clara; en septiembre, octubre y noviembre es muy pequeña.</p>
+<p class="nota-grafico">
+Septiembre es un mes caro en general en este hotel, por eso los dos puntos quedan tan arriba.
+</p>
+</section>
+<section id="pero-tampoco-aparecerán-muchas-más-habitaciones" class="level2">
+<h2 class="anchored" data-anchor-id="pero-tampoco-aparecerán-muchas-más-habitaciones">…pero tampoco aparecerán muchas más habitaciones</h2>
+<p>¿Y si espero a que alguien cancele? Mira qué pasa con 100 reservas del hotel.</p>
+<p class="titulo-grafico">
+Qué pasa con 100 reservas del resort
+</p>
+<p class="sub-grafico">
+Cada cuadrado es una reserva
+</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-c37edfacc9f28364a8fe" style="width:100%;height:390px;"></div>
+<script type="application/json" data-for="htmlwidget-c37edfacc9f28364a8fe">{"x":{"visdat":{"74f7db959d3":["function () ","plotlyVisDat"],"74f247b6838":["function () ","data"],"74f80c936":["function () ","data"],"74f59e07798":["function () ","data"],"74f759bfc1f":["function () ","data"]},"cur_data":"74f759bfc1f","attrs":{"74f247b6838":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":{},"y":{},"type":"scatter","mode":"markers","name":"73 no se cancelan","marker":{"symbol":"square","size":22,"color":"#efeee9","line":{"color":"#ffffff","width":2}},"hovertemplate":"<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","inherit":true},"74f80c936":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":{},"y":{},"type":"scatter","mode":"markers","name":"17 se cancelan con más de un mes de margen","marker":{"symbol":"square","size":22,"color":"#c9c7c0","line":{"color":"#ffffff","width":2}},"hovertemplate":"<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","inherit":true},"74f59e07798":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":{},"y":{},"type":"scatter","mode":"markers","name":"7 se cancelan entre un mes y una semana antes","marker":{"symbol":"square","size":22,"color":"#7B3294","line":{"color":"#ffffff","width":2}},"hovertemplate":"<b>7 de cada 100<\/b><br>Se cancelan entre un mes y una semana antes<extra><\/extra>","inherit":true},"74f759bfc1f":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":{},"y":{},"type":"scatter","mode":"markers","name":"3 se cancelan en la última semana","marker":{"symbol":"square","size":22,"color":"#1B7837","line":{"color":"#ffffff","width":2}},"hovertemplate":"<b>3 de cada 100<\/b><br>Se cancelan en la última semana<extra><\/extra>","inherit":true}},"layout":{"margin":{"b":10,"l":10,"t":10,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"visible":false,"range":[-0.59999999999999998,9.5999999999999996],"fixedrange":true,"title":"columna"},"yaxis":{"domain":[0,1],"automargin":true,"visible":false,"range":[-0.59999999999999998,9.5999999999999996],"scaleanchor":"x","fixedrange":true,"title":"fila"},"legend":{"x":1.02,"y":0.5,"yanchor":"middle","font":{"color":"#52514e","size":13},"traceorder":"reversed","itemclick":false,"itemdoubleclick":false},"hoverlabel":{"bgcolor":"#ffffff","font":{"color":"#0b0b0b"}},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"locale":"es","displayModeBar":false},"data":[{"x":[0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,7,7,7],"y":[0,1,2,3,4,5,6,7,8,9,0,1,2,3,4,5,6,7,8,9,0,1,2,3,4,5,6,7,8,9,0,1,2,3,4,5,6,7,8,9,0,1,2,3,4,5,6,7,8,9,0,1,2,3,4,5,6,7,8,9,0,1,2,3,4,5,6,7,8,9,0,1,2],"type":"scatter","mode":"markers","name":"73 no se cancelan","marker":{"color":"#efeee9","symbol":"square","size":22,"line":{"color":"#ffffff","width":2}},"hovertemplate":["<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>","<b>73 de cada 100<\/b><br>No se cancelan<extra><\/extra>"],"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8],"y":[3,4,5,6,7,8,9,0,1,2,3,4,5,6,7,8,9],"type":"scatter","mode":"markers","name":"17 se cancelan con más de un mes de margen","marker":{"color":"#c9c7c0","symbol":"square","size":22,"line":{"color":"#ffffff","width":2}},"hovertemplate":["<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>","<b>17 de cada 100<\/b><br>Se cancelan con más de un mes de margen<extra><\/extra>"],"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[9,9,9,9,9,9,9],"y":[0,1,2,3,4,5,6],"type":"scatter","mode":"markers","name":"7 se cancelan entre un mes y una semana antes","marker":{"color":"#7B3294","symbol":"square","size":22,"line":{"color":"#ffffff","width":2}},"hovertemplate":["<b>7 de cada 100<\/b><br>Se cancelan entre un mes y una semana antes<extra><\/extra>","<b>7 de cada 100<\/b><br>Se cancelan entre un mes y una semana antes<extra><\/extra>","<b>7 de cada 100<\/b><br>Se cancelan entre un mes y una semana antes<extra><\/extra>","<b>7 de cada 100<\/b><br>Se cancelan entre un mes y una semana antes<extra><\/extra>","<b>7 de cada 100<\/b><br>Se cancelan entre un mes y una semana antes<extra><\/extra>","<b>7 de cada 100<\/b><br>Se cancelan entre un mes y una semana antes<extra><\/extra>","<b>7 de cada 100<\/b><br>Se cancelan entre un mes y una semana antes<extra><\/extra>"],"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[9,9,9],"y":[7,8,9],"type":"scatter","mode":"markers","name":"3 se cancelan en la última semana","marker":{"color":"#1B7837","symbol":"square","size":22,"line":{"color":"#ffffff","width":2}},"hovertemplate":["<b>3 de cada 100<\/b><br>Se cancelan en la última semana<extra><\/extra>","<b>3 de cada 100<\/b><br>Se cancelan en la última semana<extra><\/extra>","<b>3 de cada 100<\/b><br>Se cancelan en la última semana<extra><\/extra>"],"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"line":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<p>De cada 100 reservas que tiene el hotel, 73 no se van a cancelar nunca, y otras 17 ya se cancelaron antes de que empezaras a buscar. Así que, desde ese momento, solo quedan por cancelarse unas 10. <strong>Unas 7 se cancelarán en las <span class="morado">tres semanas siguientes</span></strong> y <strong>solo 3 en la <span class="verde">última semana</span></strong>. Son tan pocas que no conviene contar con ellas. Esperando, no va a haber muchas más opciones.</p>
+</section>
+<section id="entonces-qué-hago" class="level2">
+<h2 class="anchored" data-anchor-id="entonces-qué-hago">Entonces, ¿qué hago?</h2>
+<div class="consejos">
+<div class="consejo">
+<div class="num">
+Si te queda un mes
+</div>
+<section id="no-esperes-algo-mejor" class="level3">
+<h3 class="anchored" data-anchor-id="no-esperes-algo-mejor">No esperes algo mejor</h3>
+<p>Desde un mes antes del viaje solo se cancelan unas 10 de cada 100 reservas. Casi no aparecen opciones nuevas, así que elige entre las que ves.</p>
+</section>
+</div>
+<div class="consejo destacado">
+<div class="num">
+Si todas te valen
+</div>
+<section id="espera-a-la-última-semana" class="level3">
+<h3 class="anchored" data-anchor-id="espera-a-la-última-semana">Espera a la última semana</h3>
+<p>Te saldrá más barato que reservar ahora, en cualquier mes del año.</p>
+</section>
+</div>
+<div class="consejo">
+<div class="num">
+Para la próxima vez
+</div>
+<section id="adelántate-mucho" class="level3">
+<h3 class="anchored" data-anchor-id="adelántate-mucho">Adelántate mucho</h3>
+<p>Con más de seis meses de antelación, el precio queda por debajo de lo habitual.</p>
+</section>
+</div>
+</div>
+<div class="nota-datos">
+<p><strong>Sobre los datos.</strong> Las reservas proceden del conjunto de datos publicado por Nuno Antonio, Ana de Almeida y Luís Nunes, <em>Hotel booking demand datasets</em>, Data in Brief (2019). Se han eliminado reservas con valores imposibles o extremos (por ejemplo, precios negativos o de más de 1.000 euros).</p>
+<p><strong>Lo que conviene tener en cuenta:</strong></p>
+<ul>
+<li>Es un solo hotel y datos de 2015 a 2017. No se puede generalizar a todos los hoteles de playa ni a la actualidad.</li>
+<li>El precio es el que se pactó al reservar, no el que el hotel ofrecía cada día.</li>
+<li>A última hora reserva otro tipo de cliente (más reservas directas y de empresas). El precio más bajo puede deberse a que el hotel rebaja para llenar habitaciones o a que esos clientes tienen tarifas distintas.</li>
+<li>Sabemos cuándo se cancela, pero no cuántas habitaciones libres tenía el hotel ni qué ofertas publicaba.</li>
+</ul>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copiado");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copiado");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Marta Benítez Hernández · Visualización de datos · Máster Universitario en Ciencia de Datos (UOC) · 2026</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

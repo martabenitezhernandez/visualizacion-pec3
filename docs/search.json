@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "¿Merece la pena esperar al último momento para reservar un hotel de playa?",
+    "section": "",
+    "text": "HotelResort en el Algarve (Portugal)\n\n\nReservas39.306\n\n\nPeriodo2015 a 2017\n\n\nFuenteAntonio, Almeida y Nunes (2019)"
+  },
+  {
+    "objectID": "index.html#reservo-ya-o-espero",
+    "href": "index.html#reservo-ya-o-espero",
+    "title": "¿Merece la pena esperar al último momento para reservar un hotel de playa?",
+    "section": "¿Reservo ya o espero?",
+    "text": "¿Reservo ya o espero?\nEs la duda de casi cualquier viaje. Y para resolverla solemos tirar de dos ideas que parecen de sentido común:\n\n\n“Si reservo a última hora, me saldrá carísimo.”\n\n\n“Si espero, alguien cancelará y aparecerá una habitación.”\n\n\nPara comprobarlas hemos analizado las reservas de un hotel de playa real: un resort del Algarve, con datos de 39.306 reservas entre 2015 y 2017. Las dos ideas resultan no cumplirse."
+  },
+  {
+    "objectID": "index.html#reservar-a-última-hora-no-sale-caro",
+    "href": "index.html#reservar-a-última-hora-no-sale-caro",
+    "title": "¿Merece la pena esperar al último momento para reservar un hotel de playa?",
+    "section": "Reservar a última hora no sale caro",
+    "text": "Reservar a última hora no sale caro\nEl precio de una habitación cambia mucho según la época del año: en agosto es mucho más caro que en noviembre. Para que eso no confunda, comparamos cada reserva con lo que costaba normalmente ese mismo mes. Un 100 % es el precio habitual; un 90 %, un 10 % más barato.\nEl resultado va en contra de lo que esperaríamos: el momento más caro para reservar no es el último, sino entre una semana y un mes antes. Quien reserva en la última semana paga un 13 % menos que quien lo hace con un mes de antelación.\n\nPrecio pagado según la antelación con la que se reservó\n\n\nPrecio comparado con lo habitual en el mismo mes (100 % = precio habitual)\n\n\n\n\n\n\n\n\nMediana del precio por noche de cada grupo de reservas. Pasa el ratón por cada punto para ver el detalle."
+  },
+  {
+    "objectID": "index.html#y-pasa-todos-los-meses-del-año",
+    "href": "index.html#y-pasa-todos-los-meses-del-año",
+    "title": "¿Merece la pena esperar al último momento para reservar un hotel de playa?",
+    "section": "Y pasa todos los meses del año",
+    "text": "Y pasa todos los meses del año\nPodría ser cosa de una temporada concreta, así que lo hemos comprobado mes a mes. En los 12 meses, reservar la última semana sale más barato que hacerlo entre 8 y 30 días antes. En la mayoría de meses la diferencia ronda el 10 %; en septiembre y octubre es casi inapreciable.\n\nPrecio de las reservas hechas la última semana y entre 8 y 30 días antes, por mes de llegada\n\n\nPrecio comparado con lo habitual en ese mes (100 % = precio habitual)\n\n\n\n\n\n\n\n\nSeptiembre es un mes caro en general en este hotel, por eso los dos puntos quedan tan arriba."
+  },
+  {
+    "objectID": "index.html#esperar-no-trae-más-habitaciones",
+    "href": "index.html#esperar-no-trae-más-habitaciones",
+    "title": "¿Merece la pena esperar al último momento para reservar un hotel de playa?",
+    "section": "Esperar no trae más habitaciones",
+    "text": "Esperar no trae más habitaciones\nLa segunda idea es que, si esperamos, alguien cancelará en el último momento y quedará una habitación libre, quizá más barata. Pero casi nadie cancela tan tarde.\nDe cada 100 reservas de este hotel, unas 73 no se cancelan y 24 se cancelan con más de una semana de margen. Solo unas 3 se cancelan en la última semana. Lo que veas disponible a pocos días del viaje es, prácticamente, lo que hay.\n\nQué pasa con 100 reservas del resort\n\n\nCada cuadrado es una reserva\n\n\n\n\n\n\n\nAdemás, quien cancela suele hacerlo pronto. Mirando solo a clientes individuales (sin contar grupos ni cupos de agencias), la mitad cancela con más de 46 días de margen, y casi un tercio (30 %) lo hace en los 3 días siguientes a reservar, como si reservara varias opciones y luego se quedara con una.\n\nCuánto faltaba para la llegada cuando los clientes cancelaron\n\n\nPorcentaje de las cancelaciones de clientes individuales"
+  },
+  {
+    "objectID": "index.html#entonces-qué-hago",
+    "href": "index.html#entonces-qué-hago",
+    "title": "¿Merece la pena esperar al último momento para reservar un hotel de playa?",
+    "section": "Entonces, ¿qué hago?",
+    "text": "Entonces, ¿qué hago?\n\n\n\nSi ya vas tarde\n\n\nEspera a la última semana\nSale más barato que reservar entre una semana y un mes antes, en cualquier mes del año.\n\n\n\n\nPero\n\n\nNo cuentes con cancelaciones\nCasi nadie cancela a última hora: lo que haya disponible es lo que hay.\n\n\n\n\nSi quieres pagar menos\n\n\nAdelántate mucho\nCon más de seis meses de antelación, el precio queda por debajo de lo habitual.\n\n\n\n\nSobre los datos. Las reservas proceden del conjunto de datos publicado por Nuno Antonio, Ana de Almeida y Luís Nunes, Hotel booking demand datasets, Data in Brief (2019). Se han eliminado reservas con valores imposibles o extremos (por ejemplo, precios negativos o de más de 1.000 euros).\nLo que conviene tener en cuenta:\n\nEs un solo hotel y datos de 2015 a 2017. No se puede generalizar a todos los hoteles de playa ni a la actualidad.\nEl precio es el que se pactó al reservar, no el que el hotel ofrecía cada día.\nA última hora reserva otro tipo de cliente (más reservas directas y de empresas). El precio más bajo puede deberse a que el hotel rebaja para llenar habitaciones o a que esos clientes tienen tarifas distintas.\nSabemos cuándo se cancela, pero no cuántas habitaciones libres tenía el hotel ni qué ofertas publicaba."
+  }
+]

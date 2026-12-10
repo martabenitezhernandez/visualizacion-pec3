@@ -1,0 +1,151 @@
+/* Estilos de la historia: tinta oscura, grises recesivos y un único color de
+   acento (verde) reservado para "última semana / última hora" */
+:root {
+  --ink-primary: #0b0b0b;
+  --ink-secondary: #52514e;
+  --ink-muted: #898781;
+  --hairline: #e1e0d9;
+  --acento: #1B7837;
+  --gris-contexto: #a3a29b;
+  --gris-suave: #dedcd5;
+  --morado: #7B3294;
+}
+
+body { color: var(--ink-primary); }
+
+/* Columna de lectura cómoda, como un artículo */
+main.content { max-width: 760px; margin-inline: auto; }
+
+h1.title { font-weight: 700; letter-spacing: -0.01em; font-size: 2.2rem; }
+.subtitle.lead { color: var(--ink-secondary); font-size: 1.2rem; }
+
+h2 {
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-top: 3rem;
+  border-bottom: none;
+}
+p { font-size: 1.05rem; line-height: 1.65; }
+
+/* Texto resaltado con el color de acento (solo para "última semana") */
+.verde { color: var(--acento); font-weight: 600; }
+/* Morado: siempre "reservar ya / entre una semana y un mes antes" */
+.morado { color: var(--morado); font-weight: 600; }
+
+/* Ficha de los datos bajo la portada */
+.ficha {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem 1.5rem;
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+  padding: 0.9rem 0;
+  margin: 1rem 0 2rem;
+  font-size: 0.95rem;
+}
+.ficha div span {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+}
+
+/* Las dos creencias del viajero */
+.creencias {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1.2rem 0 1rem;
+}
+@media (max-width: 640px) { .creencias { grid-template-columns: 1fr; } }
+.creencia {
+  border-left: 3px solid var(--gris-contexto);
+  padding: 0.4rem 0 0.4rem 1rem;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--ink-secondary);
+}
+
+/* Título y nota de cada gráfico */
+.titulo-grafico { font-weight: 600; font-size: 1.05rem; margin: 1.5rem 0 0.1rem; }
+.sub-grafico { color: var(--ink-secondary); font-size: 0.92rem; margin: 0 0 0.3rem; }
+.nota-grafico { color: var(--ink-muted); font-size: 0.85rem; margin-top: 0.2rem; }
+
+/* Consejos finales */
+.consejos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0 2rem;
+}
+@media (max-width: 760px) { .consejos { grid-template-columns: 1fr; } }
+.consejo {
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  padding: 1rem 1.1rem;
+}
+.consejo .num {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+}
+.consejo h3 { font-size: 1.1rem; margin: 0.3rem 0 0.4rem; }
+.consejo p { font-size: 0.95rem; margin: 0; color: var(--ink-secondary); }
+.consejo.destacado { border-color: var(--acento); }
+
+/* Nota sobre los datos, en letra más pequeña */
+.nota-datos {
+  border-top: 1px solid var(--hairline);
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  color: var(--ink-secondary);
+  font-size: 0.9rem;
+}
+.nota-datos p, .nota-datos li { font-size: 0.9rem; }
+
+/* Los gráficos interactivos no deben generar barras de desplazamiento */
+.cell-output-display:has(.html-widget) { overflow: visible; }
+
+/* Cifras grandes bajo el título: lo primero que se ve */
+.hero {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 0.4rem;
+}
+@media (max-width: 640px) { .hero { grid-template-columns: 1fr; } }
+.hero-dato {
+  background: #f6f5f1;
+  border-radius: 10px;
+  padding: 1.2rem 1.1rem 1rem;
+  border-top: 4px solid var(--gris-contexto);
+}
+.hero-dato.destacado { border-top-color: var(--acento); background: #eef6ef; }
+.hero-dato .cifra { font-size: 2.6rem; font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; }
+.hero-dato .cifra.verde { color: var(--acento); }
+.hero-dato .txt { color: var(--ink-secondary); font-size: 0.98rem; margin-top: 0.4rem; line-height: 1.35; }
+.hero-nota { color: var(--ink-muted); font-size: 0.85rem; margin-bottom: 2rem; }
+
+/* La duda del viajero, grande */
+.creencia {
+  border-left: 4px solid var(--gris-contexto);
+  padding: 0.6rem 0 0.6rem 1.2rem;
+  margin: 1.2rem 0;
+  font-size: 1.45rem;
+  line-height: 1.4;
+  font-style: italic;
+  color: var(--ink-primary);
+}
+.hero-dato .pre { color: var(--ink-secondary); font-size: 0.98rem; margin-bottom: 0.15rem; }
+.hero-dato .cifra { font-size: 2.3rem; white-space: nowrap; }
+.hero-dato .txt { margin-top: 0.25rem; }
+.comparacion { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.5rem; }
+.comparacion .cifra { font-size: 1.9rem; }
+.comparacion .cifra { color: var(--ink-muted); }
+.comparacion .cifra.verde { color: var(--acento); }
+.comparacion .txt { margin-top: 0.1rem; }
+
+.hero-dato .cifra.morado, .comparacion .cifra.morado { color: var(--morado); }
+.hero-dato { border-top-color: var(--hairline); }
